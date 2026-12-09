@@ -1,5 +1,15 @@
 [
   {
+    "id": "synora",
+    "name": "Synora",
+    "description": "A Synora é uma plataforma musical colaborativa pensada para aproximar músicos, cantores, bandas, equipes de louvor e estudantes de música em um único espaço.",
+    "url": "https://studio-music-blond.vercel.app/",
+    "image": "https://i.ibb.co/DPGwL0NQ/Captura-de-tela-2026-12-09-131021.png",
+    "imageAlt": "Capa ilustrada para o projeto Synora",
+    "category": "Projeto em produção",
+    "stack": ["Front-end", "Responsivo", "Pessoal"]
+  },
+  {
     "id": "sky-mvno",
     "name": "SKY Móvel — MVNO",
     "description": "Página da oferta de telefonia móvel da SKY, disponível no portfólio do currículo.",
